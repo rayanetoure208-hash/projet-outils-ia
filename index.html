@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vélo ou pas ?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🚴 Vélo ou pas ?</h1>
+        <p>La météo est-elle favorable pour sortir à vélo ?</p>
+    </header>
+
+    <main>
+        <section class="recherche">
+            <h2>Prépare ta sortie</h2>
+
+            <input
+                type="text"
+                id="ville"
+                placeholder="Entre une ville..."
+            >
+
+            <button id="bouton">Vérifier la météo</button>
+        </section>
+
+        <section id="resultat">
+            <h2>Résultat météo</h2>
+            <p id="temperature">Température : -- °C</p>
+            <p id="vent">Vent : -- km/h</p>
+            <p id="pluie">Risque de pluie : -- %</p>
+            <h2 id="conseil">Vélo ou pas ?</h2>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
